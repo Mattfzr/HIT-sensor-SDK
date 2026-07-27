@@ -1,0 +1,2 @@
+[console_scripts]
+hwk-tactile = hwk_tactile.cli:main

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hwk-tactile"
+version = "0.1.0"
+description = "华威科灵巧手压力传感器 Windows Python 串口接口"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+hwk-tactile = "hwk_tactile.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
